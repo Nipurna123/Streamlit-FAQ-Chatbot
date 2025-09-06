@@ -1,0 +1,21 @@
+question,answer
+What is Artificial Intelligence?,AI is the simulation of human intelligence in machines.
+What is Machine Learning?,Machine Learning is a subset of AI that allows systems to learn from data.
+What is Deep Learning?,Deep Learning is a branch of ML using neural networks with many layers.
+What is Python?,Python is a high-level programming language popular in AI/ML development.
+What is SQL?,SQL is a structured query language used to manage and query databases.
+What is Data Science?,Data Science is the process of analyzing data to gain insights and knowledge.
+What is NLP?,Natural Language Processing helps machines understand human language.
+What is Hugging Face?,Hugging Face provides pre-trained models and tools for NLP and AI.
+What is a Neural Network?,A neural network is a system of algorithms that mimics the human brain.
+What is a Knowledge Graph?,A knowledge graph stores information as nodes and relationships.
+What is FAISS?,FAISS is a library for efficient similarity search and clustering of vectors.
+What is a Vector Embedding?,It is a numerical representation of text or data used for similarity search.
+What is TensorFlow?,TensorFlow is an open-source machine learning library developed by Google.
+What is PyTorch?,PyTorch is an open-source machine learning framework developed by Facebook.
+What is Generative AI?,"Generative AI creates new content like text, images, or code using AI models."
+What is RAG?,Retrieval-Augmented Generation combines retrieval with generative models for better answers.
+What is ChatGPT?,ChatGPT is a conversational AI model developed by OpenAI.
+What is an API?,An API is an interface that allows software applications to communicate with each other.
+What is Cloud Computing?,Cloud Computing provides on-demand computing resources over the internet.
+What is Cybersecurity?,Cybersecurity protects systems and networks from digital attacks.
